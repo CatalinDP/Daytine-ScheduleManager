@@ -2,10 +2,6 @@
     <string name="app_name">Daily Task Manager</string>
 
     <!-- Notifications -->
-    <string name="notification_channel_name">Recordatorios de tareas</string>
-    <string name="notification_test_title">Notificación de prueba</string>
-    <string name="notification_test_text">Si ves esto, las notificaciones funcionan</string>
-    <string name="notification_task_text">Es hora de empezar tu tarea</string>
     <string name="notification_until">Hasta las %1$s</string>
     <string name="action_complete">Completar</string>
     <string name="action_snooze">Posponer 10 min</string>
@@ -19,15 +15,14 @@
 
     <!-- Common -->
     <string name="common_confirm">Confirmar</string>
-    <string name="common_dismiss">Descartar</string>
     <string name="common_cancel">Cancelar</string>
-    <string name="common_accept">Aceptar</string>
     <string name="common_enabled">Activado</string>
     <string name="common_disabled">Desactivado</string>
     <string name="common_back">Volver</string>
     <string name="common_open_settings">Abrir ajustes</string>
     <string name="common_allow">Permitir</string>
-    <string name="dialog_icon_description">Icono del diálogo</string>
+    <string name="common_retry">Reintentar</string>
+    <string name="common_continue">Continuar</string>
     <string name="error_no_app_to_open">No hay ninguna app para abrir esto</string>
 
     <!-- Home -->
@@ -38,6 +33,7 @@
     <plurals name="home_streak">
         <item quantity="one">¡Llevas una racha de %1$d día! Sigue así</item>
         <item quantity="other">¡Llevas una racha de %1$d días! Sigue así</item>
+        <item quantity="many">¡Llevas una racha de %1$d días! Sigue así</item>
     </plurals>
     <string name="home_streak_start">Completa al menos una tarea hoy para empezar tu racha</string>
 
@@ -61,6 +57,7 @@
     <plurals name="task_progress_count">
         <item quantity="one">%1$d de %2$d completada</item>
         <item quantity="other">%1$d de %2$d completadas</item>
+        <item quantity="many">%1$d de %2$d completadas</item>
     </plurals>
     <string name="task_progress_message">Vas muy bien, ya queda poco</string>
     <string name="task_progress_percent">%1$d%%</string>
@@ -73,8 +70,6 @@
     <string name="create_task_start_time">Inicio de tarea</string>
     <string name="create_task_end_time">Fin de tarea</string>
     <string name="create_task_repetition_days">Selecciona días de la semana</string>
-    <string name="create_task_select_time">Seleccionar hora</string>
-    <string name="create_task_time_dialog_title">Selecciona la hora</string>
     <string name="create_task_create_button">Crear tarea</string>
     <string name="create_task_edit_button">Editar tarea</string>
     <string name="create_task_error_name_empty">El nombre de la tarea no puede estar vacío</string>
@@ -108,9 +103,6 @@
     <string name="settings_send_feedback">Enviar comentarios</string>
     <string name="settings_unit_dialog_title">Unidad</string>
     <string name="settings_version">Versión</string>
-    <string name="settings_open_setting_description">Abrir ajuste</string>
-    <string name="settings_lead_time" tools:ignore="UnusedResources">Antelación de aviso</string>
-    <string name="settings_lead_time_exact" tools:ignore="UnusedResources">Hora exacta</string>
 
     <!-- Theme -->
     <string name="theme_system">Sistema</string>
@@ -141,8 +133,6 @@
     <string name="settings_standup_title">Levantarse</string>
     <string name="standup_start_title">Inicio de los avisos</string>
     <string name="standup_end_title">Fin de los avisos</string>
-    <string name="standup_start_error">El inicio debe ser anterior al fin</string>
-    <string name="standup_end_error">El fin debe ser posterior al inicio</string>
     <string name="standup_settings_window_selection">Selecciona la\nventana de tiempo</string>
     <string name="standup_time_error">El inicio debe ser anterior al fin</string>
     <string name="hint_dismiss">Descartar consejo</string>
@@ -154,14 +144,32 @@
     <string name="hint_task_add_body">Pulsa \"Añadir tarea\" arriba a la derecha para crear una tarea para cualquier día de la semana.</string>
     <string name="hint_task_day_selector_title">Consulta otros días</string>
     <string name="hint_task_day_selector_body">Usa las flechas de abajo para planificar tareas de cualquier día de la semana.</string>
+    <string name="hint_task_exact_alarms_title">Los recordatorios pueden llegar tarde</string>
+    <string name="hint_task_exact_alarms_body">Permite “Alarmas y recordatorios” para que avisen justo a su hora.</string>
     <string name="hint_task_swipe_delete_title">Elimina una tarea</string>
     <string name="hint_task_swipe_delete_body">Desliza una tarea para eliminarla. Puedes deshacerlo justo después.</string>
     <string name="hint_setting_section_title">Consejos</string>
     <string name="hint_setting_reset_hints">Reiniciar consejos</string>
     <string name="hint_setting_reset_confirmation">Los consejos han sido reiniciados</string>
-    <string name="settings_user_section_title">User settings</string>
-    <string name="setting_change_user_name">Change user name</string>
+    <string name="settings_user_section_title">Usuario</string>
+    <string name="setting_change_user_name">Cambiar nombre</string>
     <string name="setting_change_starting_time">Cambiar hora de inicio</string>
     <string name="settings_starting_time_dialog">Hora de inicio</string>
 
+    <string name="notifications_off_snackbar">Las notificaciones están desactivadas: no recibirás avisos de esta tarea.</string>
+    <string name="onboarding_notifications_title">Recibe avisos a tiempo</string>
+    <string name="onboarding_notifications_body">La app te avisa cuando empieza cada tarea, así no tienes que estar pendiente. Puedes cambiarlo cuando quieras en Ajustes.</string>
+    <string name="weather_location_rationale_title">¿Usar tu ubicación para el tiempo?</string>
+    <string name="weather_location_rationale_body">Para mostrar la previsión, se envía tu ubicación aproximada a Open-Meteo, un servicio meteorológico gratuito. No se guarda ni se usa para nada más.</string>
+    <string name="weather_location_denied_snackbar">El tiempo necesita acceso a la ubicación. Puedes permitirlo en Ajustes.</string>
+    <string name="temp_unit_celsius">Celsius (°C)</string>
+    <string name="temp_unit_fahrenheit">Fahrenheit (°F)</string>
+    <string name="day_previous">Día anterior</string>
+    <string name="day_next">Día siguiente</string>
+    <string name="task_mark_done">Marcar %1$s como hecha</string>
+    <string name="task_edit_action">editar tarea</string>
+    <string name="week_bar_description">%1$s: %2$d%% completado</string>
+    <string name="open_settings_for">Abrir ajustes: %1$s</string>
+    <string name="error_generic">Algo ha fallado. Inténtalo de nuevo.</string>
+    <string name="error_save_task">No se pudo guardar la tarea. Inténtalo de nuevo.</string>
 </resources>

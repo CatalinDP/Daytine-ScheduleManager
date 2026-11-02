@@ -11,29 +11,27 @@ room {
 }
 
 android {
-    namespace = "com.example.dailytaskmanager"
+    namespace = "io.github.catalindp.dailytask"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.dailytaskmanager"
+        applicationId = "io.github.catalindp.dailytask"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
-        versionName = "1.0"
+        versionName = "0.5.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
     buildTypes {
         release {
+            // AGP 9: turns on R8 code and resource shrinking. Keep rules live in src/main/keepRules/.
             optimization {
                 enable = true
             }
-            isMinifyEnabled = true
-            isShrinkResources = true
-            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
     compileOptions {
@@ -43,6 +41,16 @@ android {
     buildFeatures {
         compose = true
         buildConfig = true
+    }
+    lint {
+        // CI fails on lint errors; warnings are reported but don't block
+        abortOnError = true
+        warningsAsErrors = false
+        checkDependencies = true
+    }
+    testOptions {
+        // android.* calls in JVM tests (e.g. Log via Timber) return defaults instead of throwing
+        unitTests.isReturnDefaultValues = true
     }
 }
 
@@ -84,6 +92,10 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.timber)
     testImplementation(libs.junit)
+    testImplementation(libs.kotlinx.coroutines.test)
+    testImplementation(libs.turbine)
+    testImplementation(platform(libs.koin.bom))
+    testImplementation(libs.koin.test)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     androidTestImplementation(libs.androidx.espresso.core)

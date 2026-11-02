@@ -1,12 +1,11 @@
-# Add project specific R8 rules here.
-# AGP will combine all keep rule files in src/main/keepRules to pass to R8
+# R8 keep rules for the release build. AGP 9 passes every *.keep file in src/main/keepRules
+# to R8, on top of its default optimize rules and the consumer rules that libraries ship
+# (kotlinx.serialization, Ktor, Room, Koin, Navigation, Play Services). So this file only
+# holds what those don't cover. Manifest components are kept automatically by AAPT.
 #
-# For more details, see
-#   https://d.android.com/r/tools/r8/keep-rules
+# See https://d.android.com/r/tools/r8/keep-rules
 
-# If your project uses WebView with JS, uncomment the following
-# and specify the fully qualified class name to the JavaScript interface
-# class:
-#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
-#   public *;
-#}
+# Keep file names and line numbers so release stack traces can be retraced with mapping.txt,
+# and hide the original source file names.
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile

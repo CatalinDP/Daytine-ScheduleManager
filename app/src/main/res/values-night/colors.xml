@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="splash_background">#14141F</color> <!-- tu fondo oscuro -->
+    <!-- Same as NightBackground in ui/theme/Color.kt. -->
+    <color name="splash_background">#121318</color>
 </resources>

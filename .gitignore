@@ -90,3 +90,6 @@ compose-metrics/
 $RECYCLE.BIN/
 *.lnk
 AUDIT.md
+
+# ===== Local scratch =====
+_ime.txt

@@ -2,14 +2,10 @@
     <string name="app_name">Daily Task Manager</string>
 
     <!-- Notifications -->
-    <string name="notification_channel_name">Task reminders</string>
-    <string name="notification_test_title">Test notification</string>
-    <string name="notification_test_text">If you see this, notifications are working</string>
-    <string name="notification_task_text">Time to start your task</string>
     <string name="notification_until">Until %1$s</string>
     <string name="action_complete">Complete</string>
     <string name="action_snooze">Postpone 10 min</string>
-    <string name="channel_ongoing_name">On going task</string>
+    <string name="channel_ongoing_name">Ongoing task</string>
     <string name="channel_alerts_name">Task reminder</string>
 
 
@@ -20,15 +16,14 @@
 
     <!-- Common -->
     <string name="common_confirm">Confirm</string>
-    <string name="common_dismiss">Dismiss</string>
     <string name="common_cancel">Cancel</string>
-    <string name="common_accept">Accept</string>
     <string name="common_enabled">Enabled</string>
     <string name="common_disabled">Disabled</string>
     <string name="common_back">Back</string>
     <string name="common_open_settings">Open settings</string>
     <string name="common_allow">Allow</string>
-    <string name="dialog_icon_description">Dialog icon</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_continue">Continue</string>
     <string name="error_no_app_to_open">No app available to open this</string>
 
     <!-- Home -->
@@ -48,11 +43,11 @@
     <string name="weather_error_location_denied">location permission denied</string>
     <string name="weather_error_location_unavailable">location unavailable, check that location is turned on</string>
     <string name="weather_today_forecast">Today\'s forecast</string>
-    <string name="weather_current_temperature" translatable="false">%1$sºC</string>
+    <string name="weather_current_temperature" translatable="false">%1$s%2$s</string>
     <string name="weather_rain_probability">Chance of rain: %1$d%%</string>
     <string name="weather_icon_description">Weather icon</string>
-    <string name="weather_max" translatable="false">Max: %1$s %2$s</string>
-    <string name="weather_min" translatable="false">Min: %1$s %2$s</string>
+    <string name="weather_max" translatable="false">Max: %1$s%2$s</string>
+    <string name="weather_min" translatable="false">Min: %1$s%2$s</string>
 
     <!-- Tasks -->
     <string name="tasks_add">Add task</string>
@@ -77,8 +72,6 @@
     <string name="create_task_start_time">Task start</string>
     <string name="create_task_end_time">Task end</string>
     <string name="create_task_repetition_days">Select days of the week</string>
-    <string name="create_task_select_time">Select time</string>
-    <string name="create_task_time_dialog_title">Select time</string>
     <string name="create_task_create_button">Create task</string>
     <string name="create_task_edit_button">Edit task</string>
     <string name="create_task_error_name_empty">Task name cannot be empty</string>
@@ -112,10 +105,6 @@
     <string name="settings_send_feedback">Send feedback</string>
     <string name="settings_unit_dialog_title">Unit</string>
     <string name="settings_version">Version</string>
-    <string name="settings_version_value" translatable="false">0.5.1</string>
-    <string name="settings_open_setting_description">Open setting</string>
-    <string name="settings_lead_time" tools:ignore="UnusedResources">Notification lead time</string>
-    <string name="settings_lead_time_exact" tools:ignore="UnusedResources">Exact time</string>
 
     <!-- Theme -->
     <string name="theme_system">System</string>
@@ -123,8 +112,8 @@
     <string name="theme_dark">Dark</string>
 
     <!-- Temperature units -->
-    <string name="temp_unit_celsius" translatable="false">Cº</string>
-    <string name="temp_unit_fahrenheit" translatable="false">Fº</string>
+    <string name="temp_unit_celsius">Celsius (°C)</string>
+    <string name="temp_unit_fahrenheit">Fahrenheit (°F)</string>
 
     <!-- Onboarding -->
     <string name="onboarding_title">Daily Task Manager - %1$s</string>
@@ -150,8 +139,6 @@
     <string name="settings_standup_title">Get up</string>
     <string name="standup_start_title">Reminders start</string>
     <string name="standup_end_title">Reminders end</string>
-    <string name="standup_start_error">The start must be before the end</string>
-    <string name="standup_end_error">The end must be after the start</string>
     <string name="standup_settings_window_selection">Select the\ntime window</string>
     <string name="standup_time_error">The start must be before the end</string>
 
@@ -164,13 +151,34 @@
     <string name="hint_task_add_body">Press \"Add task\" at the top right to create a task for any day of the week.</string>
     <string name="hint_task_day_selector_title">Browse other days</string>
     <string name="hint_task_day_selector_body">Use the arrows at the bottom to plan tasks for any day of the week.</string>
+    <string name="hint_task_exact_alarms_title">Reminders may arrive late</string>
+    <string name="hint_task_exact_alarms_body">Allow “Alarms &amp; reminders” so task reminders fire exactly on time.</string>
     <string name="hint_task_swipe_delete_title">Remove a task</string>
     <string name="hint_task_swipe_delete_body">Swipe a task to delete it. You can undo right after.</string>
     <string name="hint_setting_section_title">Hints</string>
     <string name="hint_setting_reset_hints">Reset hints</string>
-    <string name="hint_setting_reset_confirmation">Hints have been reseted</string>
+    <string name="hint_setting_reset_confirmation">Hints have been reset</string>
     <string name="settings_user_section_title">User settings</string>
     <string name="setting_change_user_name">Change user name</string>
     <string name="setting_change_starting_time">Change starting time</string>
     <string name="settings_starting_time_dialog">Starting time</string>
+
+    <string name="notifications_off_snackbar">Notifications are off, so you won’t be reminded about this task.</string>
+    <string name="onboarding_notifications_title">Get reminded on time</string>
+    <string name="onboarding_notifications_body">The app sends a notification when each task starts, so you don’t have to keep checking. You can change this anytime in Settings.</string>
+    <string name="weather_location_rationale_title">Use your location for the weather?</string>
+    <string name="weather_location_rationale_body">To show the forecast, your approximate location is sent to Open-Meteo, a free weather service. It is not stored or used for anything else.</string>
+    <string name="weather_location_denied_snackbar">The weather needs location access. You can allow it in Settings.</string>
+    <string name="temp_unit_celsius_symbol" translatable="false">°C</string>
+    <string name="temp_unit_fahrenheit_symbol" translatable="false">°F</string>
+    <string name="day_previous">Previous day</string>
+    <string name="day_next">Next day</string>
+    <string name="task_mark_done">Mark %1$s as done</string>
+    <string name="task_edit_action">edit task</string>
+    <string name="week_bar_description">%1$s: %2$d%% done</string>
+    <string name="open_settings_for">Open settings: %1$s</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_save_task">The task could not be saved. Please try again.</string>
+    <string name="privacy_policy_url" translatable="false">https://cdpstudio.es/dailytask/privacy</string>
+    <string name="feedback_email" translatable="false">cdpstudioWebMobile@gmail.com</string>
 </resources>
