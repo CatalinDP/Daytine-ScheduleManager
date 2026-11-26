@@ -1,4 +1,4 @@
-# Daily Task Manager
+# DayTine
 
 [![Android CI](https://github.com/CatalinDP/DailyTaskManager/actions/workflows/android.yml/badge.svg)](https://github.com/CatalinDP/DailyTaskManager/actions/workflows/android.yml)
 [![Licencia: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -116,9 +116,9 @@ UI Compose  ──eventos──▶  ViewModel  ──▶  Caso de uso / Reposito
 ### Estructura del proyecto
 
 ```
-app/src/main/java/io/github/catalindp/dailytask/
+app/src/main/java/io/github/catalindp/daytine/
 ├── AppModule.kt               # Módulo de Koin
-├── DailyTaskApplication.kt    # Koin, Timber, canales de notificación
+├── DayTineApplication.kt      # Koin, Timber, canales de notificación
 ├── MainActivity.kt            # Splash + tema + navegación
 ├── components/                # Composables reutilizables (TaskItem, WeeklyStatView, WeatherComponent…)
 ├── dao/                       # DAOs de Room
@@ -183,7 +183,7 @@ Las builds de debug rellenan una base de datos vacía con tareas y completados d
 
 ### Privacidad
 
-Sin cuentas, analítica, anuncios ni informes de errores. Las tareas y los ajustes se quedan en el dispositivo (y en tu copia de seguridad de Google si la tienes activada). Con la tarjeta del tiempo activada, la ubicación aproximada, redondeada a ~1 km, se envía a Open-Meteo. Política completa: [`docs/privacy-policy.md`](docs/privacy-policy.md), publicada en <https://cdpstudio.es/dailytask/privacy>.
+Sin cuentas, analítica, anuncios ni informes de errores. Las tareas y los ajustes se quedan en el dispositivo (y en tu copia de seguridad de Google si la tienes activada). Con la tarjeta del tiempo activada, la ubicación aproximada, redondeada a ~1 km, se envía a Open-Meteo. Política completa: [`docs/privacy-policy.md`](docs/privacy-policy.md), publicada en <https://cdpstudio.es/daytine/privacy>.
 
 ---
 

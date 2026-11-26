@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
@@ -11,13 +13,13 @@ room {
 }
 
 android {
-    namespace = "io.github.catalindp.dailytask"
+    namespace = "io.github.catalindp.daytine"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "io.github.catalindp.dailytask"
+        applicationId = "io.github.catalindp.daytine"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
@@ -26,12 +28,25 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    // Without keystore.properties the release build comes out unsigned
+    val keystoreFile = rootProject.file("keystore.properties")
+    val releaseSigning = if (keystoreFile.exists()) {
+        val props = Properties().apply { keystoreFile.inputStream().use(::load) }
+        signingConfigs.create("release") {
+            storeFile = file(props.getProperty("storeFile"))
+            storePassword = props.getProperty("storePassword")
+            keyAlias = props.getProperty("keyAlias")
+            keyPassword = props.getProperty("keyPassword")
+        }
+    } else null
+
     buildTypes {
         release {
-            // AGP 9: turns on R8 code and resource shrinking. Keep rules live in src/main/keepRules/.
+            // Keep rules are in src/main/keepRules/
             optimization {
                 enable = true
             }
+            signingConfig = releaseSigning
         }
     }
     compileOptions {
@@ -43,13 +58,12 @@ android {
         buildConfig = true
     }
     lint {
-        // CI fails on lint errors; warnings are reported but don't block
         abortOnError = true
         warningsAsErrors = false
         checkDependencies = true
     }
     testOptions {
-        // android.* calls in JVM tests (e.g. Log via Timber) return defaults instead of throwing
+        // So Log calls don't throw in JVM tests
         unitTests.isReturnDefaultValues = true
     }
 }

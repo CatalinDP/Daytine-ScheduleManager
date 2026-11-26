@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "DailyTaskManager"
+rootProject.name = "DayTine"
 include(":app")

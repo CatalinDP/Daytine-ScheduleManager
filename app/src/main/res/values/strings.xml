@@ -1,5 +1,5 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:locale="en">
-    <string name="app_name">Daily Task Manager</string>
+    <string name="app_name">DayTine</string>
 
     <!-- Notifications -->
     <string name="notification_until">Until %1$s</string>
@@ -94,7 +94,7 @@
     <string name="settings_location_section">Location</string>
     <string name="settings_location_permission">Location permission</string>
     <string name="settings_exact_alarms">Exact alarms</string>
-    <string name="settings_feedback_subject">Feedback about DailyTask</string>
+    <string name="settings_feedback_subject">Feedback about DayTine</string>
     <string name="settings_appearance_section">Appearance</string>
     <string name="settings_theme">Theme</string>
     <string name="settings_weather_section">Weather</string>
@@ -116,9 +116,9 @@
     <string name="temp_unit_fahrenheit">Fahrenheit (°F)</string>
 
     <!-- Onboarding -->
-    <string name="onboarding_title">Daily Task Manager - %1$s</string>
+    <string name="onboarding_title">DayTine - %1$s</string>
     <string name="onboarding_image_description">App cover image with coffee and sun</string>
-    <string name="onboarding_welcome">Welcome to Daily Task Manager</string>
+    <string name="onboarding_welcome">Welcome to DayTine</string>
     <string name="onboarding_tagline">Your day, at a good pace.</string>
     <string name="onboarding_description">Organize simple reminders, celebrate your progress, and leave room for what matters</string>
     <string name="onboarding_start_time_question">What time does your day start?</string>
@@ -179,6 +179,6 @@
     <string name="open_settings_for">Open settings: %1$s</string>
     <string name="error_generic">Something went wrong. Please try again.</string>
     <string name="error_save_task">The task could not be saved. Please try again.</string>
-    <string name="privacy_policy_url" translatable="false">https://cdpstudio.es/dailytask/privacy</string>
+    <string name="privacy_policy_url" translatable="false">https://cdpstudio.es/daytine/privacy</string>
     <string name="feedback_email" translatable="false">cdpstudioWebMobile@gmail.com</string>
 </resources>

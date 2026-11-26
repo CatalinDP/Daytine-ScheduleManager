@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Dark window background, so a dark-mode start never flashes a light window. -->
-    <style name="Theme.DailyTaskManager" parent="android:Theme.Material.NoActionBar" />
+    <style name="Theme.DayTine" parent="android:Theme.Material.NoActionBar" />
 </resources>

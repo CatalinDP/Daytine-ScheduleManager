@@ -1,5 +1,5 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:locale="es">
-    <string name="app_name">Daily Task Manager</string>
+    <string name="app_name">DayTine</string>
 
     <!-- Notifications -->
     <string name="notification_until">Hasta las %1$s</string>
@@ -92,7 +92,7 @@
     <string name="settings_location_section">Localización</string>
     <string name="settings_location_permission">Permiso de localización</string>
     <string name="settings_exact_alarms">Alarmas exactas</string>
-    <string name="settings_feedback_subject">Comentarios sobre DailyTask</string>
+    <string name="settings_feedback_subject">Comentarios sobre DayTine</string>
     <string name="settings_appearance_section">Apariencia</string>
     <string name="settings_theme">Tema</string>
     <string name="settings_weather_section">Tiempo</string>
@@ -110,9 +110,9 @@
     <string name="theme_dark">Oscuro</string>
 
     <!-- Onboarding -->
-    <string name="onboarding_title">Daily Task Manager - %1$s</string>
+    <string name="onboarding_title">DayTine - %1$s</string>
     <string name="onboarding_image_description">Imagen de portada de la app con un café y el sol de fondo</string>
-    <string name="onboarding_welcome">Bienvenido a Daily Task Manager</string>
+    <string name="onboarding_welcome">Bienvenido a DayTine</string>
     <string name="onboarding_tagline">Tu día, con buen ritmo.</string>
     <string name="onboarding_description">Organiza recordatorios sencillos, celebra tu progreso y deja espacio para lo importante</string>
     <string name="onboarding_start_time_question">¿A qué hora empieza tu día?</string>

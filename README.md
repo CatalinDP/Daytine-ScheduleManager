@@ -1,4 +1,4 @@
-# Daily Task Manager
+# DayTine
 
 [![Android CI](https://github.com/CatalinDP/DailyTaskManager/actions/workflows/android.yml/badge.svg)](https://github.com/CatalinDP/DailyTaskManager/actions/workflows/android.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -116,9 +116,9 @@ Compose UI  ──events──▶  ViewModel  ──▶  Use case / Repository  
 ### Project structure
 
 ```
-app/src/main/java/io/github/catalindp/dailytask/
+app/src/main/java/io/github/catalindp/daytine/
 ├── AppModule.kt               # Koin module
-├── DailyTaskApplication.kt    # Koin, Timber, notification channels
+├── DayTineApplication.kt      # Koin, Timber, notification channels
 ├── MainActivity.kt            # Splash + theme + navigation host
 ├── components/                # Reusable composables (TaskItem, WeeklyStatView, WeatherComponent…)
 ├── dao/                       # Room DAOs
@@ -183,7 +183,7 @@ Debug builds fill an empty database with sample tasks and completions, so the da
 
 ### Privacy
 
-No accounts, analytics, ads or crash reporting. Tasks and settings stay on the device (and in your Google backup if enabled). With the weather card on, the approximate location, rounded to about 1 km, is sent to Open-Meteo. Full policy: [`docs/privacy-policy.md`](docs/privacy-policy.md), published at <https://cdpstudio.es/dailytask/privacy>.
+No accounts, analytics, ads or crash reporting. Tasks and settings stay on the device (and in your Google backup if enabled). With the weather card on, the approximate location, rounded to about 1 km, is sent to Open-Meteo. Full policy: [`docs/privacy-policy.md`](docs/privacy-policy.md), published at <https://cdpstudio.es/daytine/privacy>.
 
 ---
 

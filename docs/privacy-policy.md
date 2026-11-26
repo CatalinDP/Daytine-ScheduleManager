@@ -1,8 +1,8 @@
-# Privacy Policy — Daily Task Manager
+# Privacy Policy — DayTine
 
 _Last updated: 2 November 2026_
 
-Daily Task Manager ("the app") is developed by CatalinDP (CDP Studio). This policy explains what data the app handles and why. Contact: **cdpstudioWebMobile@gmail.com**.
+DayTine ("the app") is developed by CatalinDP (CDP Studio). This policy explains what data the app handles and why. Contact: **cdpstudioWebMobile@gmail.com**.
 
 ## Summary
 
@@ -44,7 +44,7 @@ You can turn the weather card off in Settings, or revoke the location permission
 
 ## Deleting your data
 
-Clear the app's storage (Settings › Apps › Daily Task Manager › Storage › Clear storage) or uninstall the app. This removes all data stored by the app on the device. Data in your Google backup is managed from your Google account.
+Clear the app's storage (Settings › Apps › DayTine › Storage › Clear storage) or uninstall the app. This removes all data stored by the app on the device. Data in your Google backup is managed from your Google account.
 
 ## Children
 

@@ -26,6 +26,9 @@ local.properties
 *.dex
 *.aar
 output-metadata.json
+# Release output: bundle plus R8 mapping (keep mapping.txt outside the repo for Play crash deobfuscation)
+app/release/
+mapping.txt
 
 # ===== Claves y secretos (NUNCA subir) =====
 *.jks
